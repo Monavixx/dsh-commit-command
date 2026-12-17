@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-commit-command
+      name: dsh-commit-command

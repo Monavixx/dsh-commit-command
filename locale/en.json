@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Commit message shortcut",
+    "description": "Adds /commit to the Web composer as a shortcut for asking /btw for a brief git commit message based on the current conversation. Use /commit alone, without arguments. Requires the BTW side-ask plugin; the answer appears in a BTW bubble and no tools run."
+  }
+}
